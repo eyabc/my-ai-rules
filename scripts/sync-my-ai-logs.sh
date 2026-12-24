@@ -10,6 +10,7 @@
 # - Never force-pushes.
 
 set -euo pipefail
+export GIT_TERMINAL_PROMPT=0
 
 REPO_SLUG="${MY_AI_LOGS_SLUG:-eyabc/my-ai-logs}"
 REPO_DIR="${MY_AI_LOGS_REPO:-$HOME/IdeaProjects/my-ai-logs}"
